@@ -1,5 +1,5 @@
 # Core Framework
-fastapi==0.115.6
+fastapi==0.168.3
 uvicorn[standard]==0.32.1
 pydantic==2.7.1
 pydantic-settings==2.2.1
